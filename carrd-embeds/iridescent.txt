@@ -1,7 +1,7 @@
 <!-- IRIDESCENT AUDIO page. the real code is on github: scarygood/pages/iridescent.js
      edit it THERE. this just loads the newest copy (cache busts every minute).
-     the little text in sg-iridescent-seo is for google + AI search. it vanishes once the page loads. -->
-<div id="sg-iridescent-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left"><h1>Iridescent Audio: a home studio standard for remote voice actors</h1>
+     the little text in sg-iridescent-seo is for google + AI search. it's invisible to people (no more flash between pages), search engines still read it. -->
+<div id="sg-iridescent-seo" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap"><h1>Iridescent Audio: a home studio standard for remote voice actors</h1>
 <p>Iridescent Audio evaluates remote voice actors' home studios: the space, the mic and the signal, against one clear standard. Register your studio for an evaluation.</p>
 <p><a href="https://scarygood.studio/">Home</a> · <a href="https://scarygood.studio/#services">Services</a> · <a href="https://scarygood.studio/#about">About</a> · <a href="https://scarygood.studio/#demos">Demos</a> · <a href="https://scarygood.studio/#education">Education</a> · <a href="https://scarygood.studio/#iridescent">Iridescent Audio</a></p></div>
 <div id="sg-iridescent"></div>

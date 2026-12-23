@@ -1,7 +1,7 @@
 <!-- SERVICES page. the real code is on github: scarygood/pages/services.js
      edit it THERE. this just loads the newest copy (cache busts every minute).
-     the little text in sg-services-seo is for google + AI search. it vanishes once the page loads. -->
-<div id="sg-services-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left"><h1>Services: voice casting, direction, sound design, music and score</h1>
+     the little text in sg-services-seo is for google + AI search. it's invisible to people (no more flash between pages), search engines still read it. -->
+<div id="sg-services-seo" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap"><h1>Services: voice casting, direction, sound design, music and score</h1>
 <p>From blips and gibberish to fully voiced casts, Scary Good Studio builds the audio your project needs: casting, voice direction, sound design, music and score, mixing and mastering. Teams sized to fit any budget, with remote actors in 20+ countries.</p>
 <p><a href="https://scarygood.studio/">Home</a> · <a href="https://scarygood.studio/#services">Services</a> · <a href="https://scarygood.studio/#about">About</a> · <a href="https://scarygood.studio/#demos">Demos</a> · <a href="https://scarygood.studio/#education">Education</a> · <a href="https://scarygood.studio/#iridescent">Iridescent Audio</a></p></div>
 <div id="sg-services"></div>
