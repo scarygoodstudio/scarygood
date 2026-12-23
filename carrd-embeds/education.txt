@@ -1,0 +1,8 @@
+<!-- EDUCATION page. the real code is on github: scarygood/pages/education.js
+     edit it THERE. this just loads the newest copy (cache busts every minute).
+     the little text in sg-education-seo is for google + AI search. it vanishes once the page loads. -->
+<div id="sg-education-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left"><h1>Learn voice acting with Melissa Medína</h1>
+<p>Voice acting coaching with Melissa Medína, plus singing and guitar lessons, sound design packs and music from Randy Greer.</p>
+<p><a href="https://scarygood.studio/">Home</a> · <a href="https://scarygood.studio/#services">Services</a> · <a href="https://scarygood.studio/#about">About</a> · <a href="https://scarygood.studio/#demos">Demos</a> · <a href="https://scarygood.studio/#education">Education</a> · <a href="https://scarygood.studio/#iridescent">Iridescent Audio</a></p></div>
+<div id="sg-education"></div>
+<script>(function(){var s=document.createElement('script');s.src='https://scarygoodstudio.github.io/scarygood/pages/education.js?v='+Math.floor(Date.now()/60000);document.body.appendChild(s);})();</script>

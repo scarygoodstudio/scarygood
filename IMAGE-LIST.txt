@@ -1,0 +1,95 @@
+scary good · every file the site uses
+(filename  ->  pages that use it)  mp3s live in the repo's top folder, not listed
+
+bg/about-contact-magenta.jpg                      1099 KB   about
+bg/about-hero-3.jpg                               1492 KB   about, services
+bg/about-scary-different.jpg                      1430 KB   about
+bg/demos-faq.jpg                                  1308 KB   demos
+bg/demos-hero-purplestripes-dark.jpg              1742 KB   demos
+bg/demos-nowplaying-purple.jpg                    1187 KB   demos
+bg/edu-contact-pink.jpg                           1164 KB   education
+bg/edu-hero-yellow-flipped.jpg                    1106 KB   education
+bg/home-curtains.jpg                                22 KB   home
+bg/home-deepred.jpg                                355 KB   home
+bg/home-hearourwork-blur.jpg                       311 KB   home
+bg/home-hero-redstripes.jpg                        570 KB   home
+bg/irid-contact-grey.jpg                           803 KB   iridescent
+bg/irid-greyfog-2.jpg                              766 KB   iridescent
+bg/irid-greyfog.jpg                                877 KB   iridescent
+bg/irid-standard-grey.jpg                          825 KB   iridescent
+bg/irid-wreath-hero.jpg                            112 KB   iridescent
+bg/red4-contact.jpg                               1133 KB   demos, home
+bg/services-contact-8.jpg                         1543 KB   services
+bg/services-hero.jpg                               701 KB   services
+bg/services-sound-green.jpg                        849 KB   services
+covers/afterimage.jpg                               33 KB   services
+covers/cookie-run-kingdom.jpg                       39 KB   services
+covers/dark-envoy.jpg                               30 KB   services
+covers/final-fantasy-brave-exvius.jpg               39 KB   services
+covers/free-fire-max.jpg                            36 KB   services
+covers/honkai-star-rail.jpg                         38 KB   services
+covers/instruments-of-destruction.jpg               36 KB   services
+covers/oribis.jpg                                   40 KB   services
+covers/rara-boom.jpg                                40 KB   services
+covers/the-mortuary-assistant.jpg                   22 KB   services
+fonts/AnaTwo.woff2                                  30 KB   about, demos, education, home, iridescent, services
+fonts/CasualHuman.otf                              142 KB   about, demos, education, home, iridescent, services
+fonts/CasualHumanBold.otf                          189 KB   about, demos, education, home, iridescent, services
+fonts/Cebigej.woff2                                 45 KB   about, demos, education, home, iridescent, services
+fonts/DarkLuna.otf                                  34 KB   about, demos, education, home, iridescent, services
+fonts/Drustic.woff2                                261 KB   about, demos, education, home, iridescent, services
+fonts/Godrig.otf                                    72 KB   about, demos, education, home, iridescent, services
+fonts/Laelia.woff2                                  61 KB   about, demos, education, home, iridescent, services
+fonts/LesRomantic.otf                               69 KB   about, demos, education, home, iridescent, services
+fonts/Matriver.woff2                               199 KB   about, demos, education, home, iridescent, services
+fonts/Mattador.otf                                  59 KB   about, demos, education, home, iridescent, services
+fonts/RDDots.otf                                   730 KB   about, demos, education, home, iridescent, services
+fonts/RDSans.otf                                   171 KB   about, demos, education, home, iridescent, services
+fonts/Relico.otf                                    65 KB   about, demos, education, home, iridescent, services
+fonts/Roffene.otf                                   36 KB   about, demos, education, home, iridescent, services
+fonts/RottenArch.otf                               325 KB   about, demos, education, home, iridescent, services
+fonts/Rotura.otf                                    32 KB   about, demos, education, home, iridescent, services
+fonts/Samantha.otf                                 435 KB   about, demos, education, home, iridescent, services
+fonts/Starley.otf                                   60 KB   about, demos, education, home, iridescent, services
+fonts/Thelion.otf                                   39 KB   about, demos, education, home, iridescent, services
+logos/ace-combat.png                                21 KB   home
+logos/borderlands-4.png                             89 KB   home
+logos/caesars-palace.png                            26 KB   home
+logos/cafe-bustelo.png                              32 KB   home
+logos/estee-lauder.png                              47 KB   home
+logos/fallout-76.png                                45 KB   home
+logos/final-fantasy-xiv.png                         93 KB   home
+logos/google.png                                    50 KB   home
+logos/granblue-fantasy-relink.png                   52 KB   home
+logos/iridescent-audio-award.png                   389 KB   education
+logos/lexus.png                                     56 KB   home
+logos/mcdonalds.png                                 35 KB   home
+logos/microsoft.png                                 44 KB   home
+logos/return-to-monkey-island.png                   29 KB   home
+logos/selaco.png                                    28 KB   home
+logos/star-wars-the-old-republic.png                74 KB   home
+logos/starfield.png                                 27 KB   home
+logos/the-mortuary-assistant.png                    41 KB   home
+logos/toyota.png                                    83 KB   home
+logos/valorant.png                                  22 KB   home
+logos/verizon.png                                   45 KB   home
+logos/warframe.png                                   6 KB   home
+logos/world-war-z.png                                8 KB   home
+logos/xbox.png                                      60 KB   home
+pics/gdc-randy-melissa.jpg                         167 KB   about
+pics/melissa.jpg                                   112 KB   about, education, services
+pics/mic.jpg                                       111 KB   home
+pics/randy.jpg                                      74 KB   about, demos, education, services
+pics/reels.jpg                                     145 KB   home
+pics/zooka-the-menace.jpg                          268 KB   about
+video/home-hero-loop.mp4                           749 KB   home
+video/vhs-loop.mp4                                 195 KB   education, home, iridescent, services
+work/alien-monday.jpg                               16 KB   home, services
+work/fallen-tear-the-ascension.jpg                  32 KB   home, services
+work/lovania.jpg                                   120 KB   home
+work/stargate-timekeepers.jpg                       40 KB   home, services
+work/starship-troopers-terran-command.jpg           30 KB   home, services
+work/the-chronos-event.jpg                          36 KB   home, services
+work/tlatoani.jpg                                   37 KB   home, services
+work/world-war-z-viral-state.jpg                    97 KB   home
+work/zephon.jpg                                     28 KB   home, services

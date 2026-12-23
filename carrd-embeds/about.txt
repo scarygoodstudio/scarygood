@@ -1,0 +1,8 @@
+<!-- ABOUT page. the real code is on github: scarygood/pages/about.js
+     edit it THERE. this just loads the newest copy (cache busts every minute).
+     the little text in sg-about-seo is for google + AI search. it vanishes once the page loads. -->
+<div id="sg-about-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left"><h1>About Scary Good Studio: Randy Greer and Melissa Medína</h1>
+<p>Scary Good Studio is Randy Greer (sound designer, composer, audio engineer) and Melissa Medína (voice actor and voice director), plus Zooka, the studio dog. Creative collaborators first.</p>
+<p><a href="https://scarygood.studio/">Home</a> · <a href="https://scarygood.studio/#services">Services</a> · <a href="https://scarygood.studio/#about">About</a> · <a href="https://scarygood.studio/#demos">Demos</a> · <a href="https://scarygood.studio/#education">Education</a> · <a href="https://scarygood.studio/#iridescent">Iridescent Audio</a></p></div>
+<div id="sg-about"></div>
+<script>(function(){var s=document.createElement('script');s.src='https://scarygoodstudio.github.io/scarygood/pages/about.js?v='+Math.floor(Date.now()/60000);document.body.appendChild(s);})();</script>

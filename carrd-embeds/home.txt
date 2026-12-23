@@ -1,0 +1,8 @@
+<!-- HOME page. the real code is on github: scarygood/pages/home.js
+     edit it THERE. this just loads the newest copy (cache busts every minute).
+     the little text in sg-home-seo is for google + AI search. it vanishes once the page loads. -->
+<div id="sg-home-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left"><h1>Scary Good Studio: human-made audio for games, animation and film</h1>
+<p>Scary Good Studio is a two-person audio post-production studio run by Randy Greer and Melissa Medína. We handle voice casting, voice direction, voice acting, sound design, music and score, mixing and mastering for games, animation and film, with celebrity talent on call and no synthetic voices.</p>
+<p><a href="https://scarygood.studio/">Home</a> · <a href="https://scarygood.studio/#services">Services</a> · <a href="https://scarygood.studio/#about">About</a> · <a href="https://scarygood.studio/#demos">Demos</a> · <a href="https://scarygood.studio/#education">Education</a> · <a href="https://scarygood.studio/#iridescent">Iridescent Audio</a></p></div>
+<div id="sg-home"></div>
+<script>(function(){var s=document.createElement('script');s.src='https://scarygoodstudio.github.io/scarygood/pages/home.js?v='+Math.floor(Date.now()/60000);document.body.appendChild(s);})();</script>
