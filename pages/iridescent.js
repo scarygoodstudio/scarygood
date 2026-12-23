@@ -47,7 +47,6 @@ if (window.__sg_iridescent_loaded) return; window.__sg_iridescent_loaded = true;
    ======================================================================== */
 window.SG = window.SG || {
   ASSETS: 'https://scarygoodstudio.github.io/scarygood/',
-  MP3S:   'https://melissamedinavo.github.io/scarygood/',   // demos still live here. when i move them, change this one line (x6 files)
   SWAP: {
     // 'pics/randy.jpg': 'https://somewhere.else/randy.jpg'
   },
@@ -260,7 +259,7 @@ const TPL = `<div class="sgN" ref="{{setRoot}}" style="position: relative; heigh
 <h1 class="boot" style="animation-duration: 2s; margin: 16px 0 0; font-family: 'Thelion'; font-weight: 400; font-size: clamp(56px, 7.6vw, 120px); line-height: 0.92; letter-spacing: 0.01em; text-shadow: 0 0 40px rgba(184,50,58,0.45)"><span class="irid">Iridescent</span> Audio Award</h1>
 <p class="boot" style="margin: 14px 0 0; font-family: var(--scr); font-size: calc(clamp(26px, 2.8vw, 38px) * var(--ss, 1)); color: #E8C9A0; animation-delay: 1s">audio, a cut above the rest.</p>
 <p class="boot body" style="margin: 26px auto 0; max-width: 600px; color: #D9C8AE; animation-delay: 1.2s">A certification for remote voice actors that proves your recording space meets or exceeds the technical standard of AAA studios. You book a 30-minute evaluation, we listen to your voice and your space, and if it measures up, your name goes on the register.</p>
-<div class="boot" style="margin-top: 34px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; animation-delay: 1.4s"><a class="pill solid" href="https://scarygood.studio/#iridescent" data-jump="what">Request an evaluation</a><a class="pill" href="https://scarygood.studio/#iridescent" data-jump="register">See the register</a></div>
+<div class="boot" style="margin-top: 34px; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; animation-delay: 1.4s"><a class="pill solid" href="https://tidycal.com/hfaaudio/iridescent-audio" target="_blank" rel="noopener">Request an evaluation</a><a class="pill" href="https://scarygood.studio/#iridescent" data-jump="register">See the register</a></div>
 </div>
 </section>
 
@@ -293,7 +292,7 @@ const TPL = `<div class="sgN" ref="{{setRoot}}" style="position: relative; heigh
 <p class="log" style="margin: 0; color: #B9D7D0">START HERE</p>
 <p style="margin: 10px 0 0; font-family: 'Thelion'; font-size: clamp(40px, 4vw, 56px); line-height: 0.95">The evaluation</p>
 <div style="margin-top: 20px; display: flex; gap: 34px"><span><span class="log" style="font-size: 9.5px">LENGTH</span><span style="display: block; font-family: 'Thelion'; font-size: 36px">30 min</span></span><span><span class="log" style="font-size: 9.5px">FEE</span><span class="irid" style="display: block; font-family: 'Thelion'; font-size: 36px">$60</span></span></div>
-<a class="pill solid" href="mailto:scarygoodstudio@gmail.com?subject=Iridescent%20Audio%20evaluation%20request" style="margin-top: 22px; width: 100%">Request an appointment</a>
+<a class="pill solid" href="https://tidycal.com/hfaaudio/iridescent-audio" target="_blank" rel="noopener" style="margin-top: 22px; width: 100%">Request an appointment</a>
 </div>
 </div></section>
 
@@ -363,7 +362,6 @@ const TPL = `<div class="sgN" ref="{{setRoot}}" style="position: relative; heigh
 const SG = window.SG;
 const fix = (s) => s
   .replace(/@@A:([^@]+)@@/g, (_, n) => (SG.SWAP && SG.SWAP[n]) || (SG.ASSETS || '') + n)
-  .replace(/@@M:([^@]+)@@/g, (_, n) => (SG.MP3S || '') + n)
   .replace(/@@S:([a-z]+)@@/g, (_, k) => (SG.SHOP && SG.SHOP[k]) || 'https://scarygood.studio/#education');
 (() => {
   const st = document.createElement('style'); st.textContent = fix(SG_CSS); document.head.appendChild(st);
