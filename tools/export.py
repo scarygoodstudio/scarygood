@@ -418,3 +418,54 @@ for file, key, nice in PAGES:
     open(f'{OUT}/pages/{key}.js', 'w').write(convert(file, key, nice))
     open(f'{OUT}/carrd-embeds/{key}.txt', 'w').write(loader(key, nice))
     print('ok', key)
+
+# ---------- the ONE embed version: one carrd section, one embed, it swaps pages itself ----------
+def one_embed():
+    roots = '\n'.join(f'<div id="sg-{k}" class="sgPage" style="display:none"></div>' for _, k, _ in PAGES)
+    seo = '\n'.join(f'<h2>{SEO[k][0]}</h2>\n<p>{SEO[k][1]}</p>' for _, k, _ in PAGES)
+    nav = ' · '.join(f'<a href="{SITE if k == "home" else SITE + "#" + k}">{"Iridescent Audio" if k == "iridescent" else n.title()}</a>' for _, k, n in PAGES)
+    return f'''<!-- SCARY GOOD · the whole site in ONE embed
+     carrd setup: one section (the default one), one Embed (Code, Inline), paste ALL of this. that's it.
+     how it works: the address decides which page shows.
+       scarygood.studio            -> home
+       scarygood.studio/#services  -> services   (same for #about #demos #education #iridescent)
+       scarygood.studio/?go=register#iridescent -> iridescent, scrolled to the register
+     the real code for each page is on github: scarygood/pages/<page>.js  (edit there, not here)
+     the seo text below is for google + AI search, it hides itself once a page loads. -->
+<div id="sg-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left">
+<h1>Scary Good Studio</h1>
+{seo}
+<p>{nav}</p></div>
+{roots}
+<script>(function(){{
+  // traffic cop: shows the page that matches the #thing in the address, hides the rest
+  var PAGES={json.dumps(KEYS)}, BASE='{ASSETS}pages/';
+  function which(){{var h=(location.hash||'').replace('#','').split('#')[0];return PAGES.indexOf(h)>-1?h:'home';}}
+  var last=null;
+  function swap(){{
+    var k=which();
+    PAGES.forEach(function(p){{var el=document.getElementById('sg-'+p);if(el)el.style.display=(p===k)?'block':'none';}});
+    if(last!==null&&last!==k){{window.scrollTo(0,0);}}
+    last=k;
+    var seo=document.getElementById('sg-seo');if(seo)seo.style.display='none';
+  }}
+  window.addEventListener('hashchange',swap);
+  // carrd likes to grab #links for its own sections. we have none, so we catch page links first
+  window.addEventListener('click',function(e){{
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.dataset.jump)return;
+    var h=a.getAttribute('href')||'',m=h.match(/^(?:https?:\\/\\/(?:www\\.)?scarygood\\.studio)?\\/?(\\?[^#]*)?#?([a-z-]*)(?:#([\\w-]+))?$/);
+    if(!m||(h.indexOf('scarygood.studio')<0&&h.charAt(0)!=='#'))return;
+    var k=m[2]||'home';if(PAGES.indexOf(k)<0)return;
+    e.preventDefault();e.stopPropagation();
+    if(m[3])window.__sgGo=m[3];
+    history.pushState(null,'',k==='home'?location.pathname:'#'+k);swap();
+  }},true);
+  window.addEventListener('popstate',swap);
+  swap();
+  // load all 6 page files (each one only wakes up when its page is showing)
+  var v=Math.floor(Date.now()/60000);
+  PAGES.forEach(function(p){{var s=document.createElement('script');s.src=BASE+p+'.js?v='+v;document.body.appendChild(s);}});
+}})();</script>
+'''
+open(f'{OUT}/carrd-embeds/ALL-IN-ONE.txt', 'w').write(one_embed())
+print('ok ALL-IN-ONE')

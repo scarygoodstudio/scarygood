@@ -1,0 +1,58 @@
+<!-- SCARY GOOD · the whole site in ONE embed
+     carrd setup: one section (the default one), one Embed (Code, Inline), paste ALL of this. that's it.
+     how it works: the address decides which page shows.
+       scarygood.studio            -> home
+       scarygood.studio/#services  -> services   (same for #about #demos #education #iridescent)
+       scarygood.studio/?go=register#iridescent -> iridescent, scrolled to the register
+     the real code for each page is on github: scarygood/pages/<page>.js  (edit there, not here)
+     the seo text below is for google + AI search, it hides itself once a page loads. -->
+<div id="sg-seo" style="max-width:860px;margin:40px auto;padding:0 24px;color:#cfc8bf;font:15px/1.6 Georgia,serif;text-align:left">
+<h1>Scary Good Studio</h1>
+<h2>Scary Good Studio: human-made audio for games, animation and film</h2>
+<p>Scary Good Studio is a two-person audio post-production studio run by Randy Greer and Melissa Medína. We handle voice casting, voice direction, voice acting, sound design, music and score, mixing and mastering for games, animation and film, with celebrity talent on call and no synthetic voices.</p>
+<h2>Services: voice casting, direction, sound design, music and score</h2>
+<p>From blips and gibberish to fully voiced casts, Scary Good Studio builds the audio your project needs: casting, voice direction, sound design, music and score, mixing and mastering. Teams sized to fit any budget, with remote actors in 20+ countries.</p>
+<h2>About Scary Good Studio: Randy Greer and Melissa Medína</h2>
+<p>Scary Good Studio is Randy Greer (sound designer, composer, audio engineer) and Melissa Medína (voice actor and voice director), plus Zooka, the studio dog. Creative collaborators first.</p>
+<h2>Voice acting demo production by Scary Good Studio</h2>
+<p>Custom voice demos for commercial, animation and video game actors. Custom-written scripts, directed sessions, full mix and master. Agents and casting directors call us their secret weapon.</p>
+<h2>Learn voice acting with Melissa Medína</h2>
+<p>Voice acting coaching with Melissa Medína, plus singing and guitar lessons, sound design packs and music from Randy Greer.</p>
+<h2>Iridescent Audio: a home studio standard for remote voice actors</h2>
+<p>Iridescent Audio evaluates remote voice actors' home studios: the space, the mic and the signal, against one clear standard. Register your studio for an evaluation.</p>
+<p><a href="https://scarygood.studio/">Home</a> · <a href="https://scarygood.studio/#services">Services</a> · <a href="https://scarygood.studio/#about">About</a> · <a href="https://scarygood.studio/#demos">Demos</a> · <a href="https://scarygood.studio/#education">Education</a> · <a href="https://scarygood.studio/#iridescent">Iridescent Audio</a></p></div>
+<div id="sg-home" class="sgPage" style="display:none"></div>
+<div id="sg-services" class="sgPage" style="display:none"></div>
+<div id="sg-about" class="sgPage" style="display:none"></div>
+<div id="sg-demos" class="sgPage" style="display:none"></div>
+<div id="sg-education" class="sgPage" style="display:none"></div>
+<div id="sg-iridescent" class="sgPage" style="display:none"></div>
+<script>(function(){
+  // traffic cop: shows the page that matches the #thing in the address, hides the rest
+  var PAGES=["home", "services", "about", "demos", "education", "iridescent"], BASE='https://scarygoodstudio.github.io/scarygood/pages/';
+  function which(){var h=(location.hash||'').replace('#','').split('#')[0];return PAGES.indexOf(h)>-1?h:'home';}
+  var last=null;
+  function swap(){
+    var k=which();
+    PAGES.forEach(function(p){var el=document.getElementById('sg-'+p);if(el)el.style.display=(p===k)?'block':'none';});
+    if(last!==null&&last!==k){window.scrollTo(0,0);}
+    last=k;
+    var seo=document.getElementById('sg-seo');if(seo)seo.style.display='none';
+  }
+  window.addEventListener('hashchange',swap);
+  // carrd likes to grab #links for its own sections. we have none, so we catch page links first
+  window.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]');if(!a||a.dataset.jump)return;
+    var h=a.getAttribute('href')||'',m=h.match(/^(?:https?:\/\/(?:www\.)?scarygood\.studio)?\/?(\?[^#]*)?#?([a-z-]*)(?:#([\w-]+))?$/);
+    if(!m||(h.indexOf('scarygood.studio')<0&&h.charAt(0)!=='#'))return;
+    var k=m[2]||'home';if(PAGES.indexOf(k)<0)return;
+    e.preventDefault();e.stopPropagation();
+    if(m[3])window.__sgGo=m[3];
+    history.pushState(null,'',k==='home'?location.pathname:'#'+k);swap();
+  },true);
+  window.addEventListener('popstate',swap);
+  swap();
+  // load all 6 page files (each one only wakes up when its page is showing)
+  var v=Math.floor(Date.now()/60000);
+  PAGES.forEach(function(p){var s=document.createElement('script');s.src=BASE+p+'.js?v='+v;document.body.appendChild(s);});
+})();</script>
